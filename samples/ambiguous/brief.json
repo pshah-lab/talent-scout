@@ -1,0 +1,166 @@
+{
+  "role": "Software Engineer",
+  "location": "Texas",
+  "generated_at": "2026-12-14T12:49:11+00:00",
+  "summary": "The talent market for Software Engineers in Texas shows active demand across 53 distinct employers, with 91 relevant postings analyzed. Salary data is thin, with only 13 postings disclosing pay figures, but the median stands at $135,000.",
+  "insights": [
+    {
+      "dimension": "demand",
+      "finding": "There are 91 relevant postings spread across 53 distinct employers in Texas.",
+      "confidence": "High",
+      "confidence_reason": "91 postings (High >= 30, Medium >= 10)",
+      "postings_count": 91,
+      "evidence_posting_ids": [
+        "5996272986",
+        "5996272974",
+        "5996272946",
+        "5975947797",
+        "5989969751",
+        "5998828794",
+        "5989970167",
+        "5996234394"
+      ]
+    },
+    {
+      "dimension": "demand",
+      "finding": "Top hiring employers include Housecall Pro with 6 postings and Oracle Corporation with 5 postings.",
+      "confidence": "Medium",
+      "confidence_reason": "11 postings (High >= 30, Medium >= 10)",
+      "postings_count": 11,
+      "evidence_posting_ids": [
+        "5994771972",
+        "5994772344",
+        "5994772531",
+        "5994772122",
+        "5994772126",
+        "5994772110",
+        "5989973342",
+        "5973283770"
+      ]
+    },
+    {
+      "dimension": "compensation",
+      "finding": "Pay data is thin, with only 13 postings disclosing salary information out of 91 relevant postings.",
+      "confidence": "Medium",
+      "confidence_reason": "13 postings (High >= 30, Medium >= 10)",
+      "postings_count": 13,
+      "evidence_posting_ids": [
+        "5996272986",
+        "5996272974",
+        "5996272946",
+        "5975947797",
+        "5994422570",
+        "6002259707",
+        "5984593432",
+        "5971189319"
+      ]
+    },
+    {
+      "dimension": "compensation",
+      "finding": "For positions with disclosed pay, the median salary is $135,000 with a p75 of $188,000.",
+      "confidence": "Medium",
+      "confidence_reason": "13 postings (High >= 30, Medium >= 10)",
+      "postings_count": 13,
+      "evidence_posting_ids": [
+        "5996272986",
+        "5996272974",
+        "5996272946",
+        "5975947797",
+        "5994422570",
+        "6002259707",
+        "5984593432",
+        "5971189319"
+      ]
+    },
+    {
+      "dimension": "skills",
+      "finding": "C++ is the most requested skill, appearing in 10 postings.",
+      "confidence": "Medium",
+      "confidence_reason": "10 postings (High >= 30, Medium >= 10)",
+      "postings_count": 10,
+      "evidence_posting_ids": [
+        "5994422570",
+        "5998542776",
+        "5996789173",
+        "5989976910",
+        "5989978241",
+        "5989975869",
+        "5989975507",
+        "5989973410"
+      ]
+    }
+  ],
+  "recommendations": {
+    "job_title": "Software Engineer",
+    "salary_band": {
+      "low": 135000.0,
+      "high": 188000.0,
+      "currency": "USD",
+      "period": "year",
+      "basis": "Middle 50% of disclosed pay across 13 postings"
+    },
+    "top_skills": [
+      "C++",
+      "Java",
+      "Linux",
+      "Python",
+      ".NET",
+      "RESTful API"
+    ]
+  },
+  "hiring_outlook": {
+    "rating": "Competitive",
+    "reason": "53 distinct employers generated 91 relevant postings with 50 posted in the last 7 days."
+  },
+  "key_numbers": {
+    "relevant_postings": 91,
+    "distinct_employers": 53,
+    "posted_last_30_days": 91,
+    "pay_disclosed_share": 0.14,
+    "median_pay": 135000,
+    "pay_p25": 135000,
+    "pay_p75": 188000,
+    "currency": "USD",
+    "pay_period": "year"
+  },
+  "run_notes": {
+    "questions_and_answers": [
+      {
+        "question": "What specific engineering discipline are you looking for, such as Software Engineer or Civil Engineer?",
+        "answer": "Software Engineer"
+      },
+      {
+        "question": "Do you want to search the entire state of Texas or a specific city like Austin or Houston?",
+        "answer": "Statewide"
+      }
+    ],
+    "postings_fetched": 100,
+    "postings_analysed": 100,
+    "fetch_attempts": 1,
+    "search_plans": [
+      {
+        "title_variants": [
+          "Software Engineer",
+          "Software Developer"
+        ],
+        "where": "Texas",
+        "country_code": "us",
+        "max_days_old": 30,
+        "target_postings": 100,
+        "title_only": true,
+        "rationale": "Search variants for software engineering roles in Texas to build a comprehensive talent market brief."
+      }
+    ],
+    "assumptions": [
+      "Any seniority",
+      "Any work mode",
+      "Pay reported in USD per year",
+      "Country code set to US for Texas"
+    ],
+    "data_caveats": [
+      "78 postings had only an Adzuna salary estimate; excluded from pay figures.",
+      "Adzuna returns description excerpts, not full ads, so skill counts may undercount.",
+      "Postings show employer demand only; candidate supply is not measured."
+    ]
+  }
+}

@@ -1,0 +1,9 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+venv/
+outputs/
+.pytest_cache/
+*.pdf
+.DS_Store

@@ -1,0 +1,143 @@
+{
+  "role": "Data Analyst",
+  "location": "Bangalore",
+  "generated_at": "2026-12-14T12:50:08+00:00",
+  "summary": "The talent market for Data Analyst roles in Bangalore shows moderate demand across 38 distinct employers. Pay data is thin with only 4 postings disclosing compensation figures.",
+  "insights": [
+    {
+      "dimension": "demand",
+      "finding": "There are 44 relevant job postings from 38 distinct employers currently active in Bangalore.",
+      "confidence": "High",
+      "confidence_reason": "44 postings (High >= 30, Medium >= 10)",
+      "postings_count": 44,
+      "evidence_posting_ids": [
+        "5983734064",
+        "5969568911",
+        "5987233012",
+        "5996767200",
+        "5988869393",
+        "5972408749",
+        "5972370915",
+        "5987239980"
+      ]
+    },
+    {
+      "dimension": "demand",
+      "finding": "A total of 19 postings have been published in the last 7 days, indicating steady recent activity.",
+      "confidence": "Medium",
+      "confidence_reason": "19 postings (High >= 30, Medium >= 10)",
+      "postings_count": 19,
+      "evidence_posting_ids": [
+        "5983734064",
+        "5969568911",
+        "5987233012",
+        "5996767200",
+        "5988869393",
+        "5972408749",
+        "5972370915",
+        "5987239980"
+      ]
+    },
+    {
+      "dimension": "compensation",
+      "finding": "Only 4 postings disclose salary details, with a median pay of ₹15.2L per year.",
+      "confidence": "Low",
+      "confidence_reason": "4 postings (High >= 30, Medium >= 10)",
+      "postings_count": 4,
+      "evidence_posting_ids": [
+        "5987233012",
+        "5997996462",
+        "5993596793",
+        "5967974292"
+      ]
+    },
+    {
+      "dimension": "skills",
+      "finding": "SQL is the most requested skill, appearing in 4 postings.",
+      "confidence": "Low",
+      "confidence_reason": "4 postings (High >= 30, Medium >= 10)",
+      "postings_count": 4,
+      "evidence_posting_ids": [
+        "5983734064",
+        "5996767200",
+        "6000805227",
+        "5993596793"
+      ]
+    },
+    {
+      "dimension": "skills",
+      "finding": "Power BI is also in demand, appearing in 3 postings.",
+      "confidence": "Low",
+      "confidence_reason": "3 postings (High >= 30, Medium >= 10)",
+      "postings_count": 3,
+      "evidence_posting_ids": [
+        "5983734064",
+        "5996767200",
+        "5988869388"
+      ]
+    }
+  ],
+  "recommendations": {
+    "job_title": "Data Analyst",
+    "salary_band": {
+      "low": 1237500.0,
+      "high": 1687500.0,
+      "currency": "INR",
+      "period": "year",
+      "basis": "Middle 50% of disclosed pay across 4 postings"
+    },
+    "top_skills": [
+      "SQL",
+      "Power BI",
+      "Python",
+      "Azure",
+      "DAX",
+      "Databricks"
+    ]
+  },
+  "hiring_outlook": {
+    "rating": "Competitive",
+    "reason": "38 distinct employers are competing across 44 relevant postings, driving a competitive talent landscape."
+  },
+  "key_numbers": {
+    "relevant_postings": 44,
+    "distinct_employers": 38,
+    "posted_last_30_days": 44,
+    "pay_disclosed_share": 0.09,
+    "median_pay": 1525000,
+    "pay_p25": 1237500,
+    "pay_p75": 1687500,
+    "currency": "INR",
+    "pay_period": "year"
+  },
+  "run_notes": {
+    "questions_and_answers": [],
+    "postings_fetched": 62,
+    "postings_analysed": 62,
+    "fetch_attempts": 1,
+    "search_plans": [
+      {
+        "title_variants": [
+          "Data Analyst",
+          "Business Data Analyst",
+          "Data Analytics Specialist"
+        ],
+        "where": "Bangalore",
+        "country_code": "in",
+        "max_days_old": 30,
+        "target_postings": 100,
+        "title_only": true,
+        "rationale": "Searching for Data Analyst variants in Bangalore to capture a comprehensive talent market view."
+      }
+    ],
+    "assumptions": [
+      "Any seniority",
+      "Any work mode",
+      "Pay reported in INR per year"
+    ],
+    "data_caveats": [
+      "Adzuna returns description excerpts, not full ads, so skill counts may undercount.",
+      "Postings show employer demand only; candidate supply is not measured."
+    ]
+  }
+}
